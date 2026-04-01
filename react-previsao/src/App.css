@@ -1,0 +1,85 @@
+.container {
+  max-width: 1000px;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #fff;
+  text-align: center;
+}
+
+input {
+  padding: 20px;
+  border-radius: 20px;
+  position: relative;
+  left: 20%;
+  border: none;
+  width: 60%;
+  min-width: 300px;
+  outline: none;
+  margin-top: 30px;
+  box-shadow: 2px 13px 31px 16px rgba(0, 0, 0, 0.3);
+}
+
+button {
+  background-color: #ff9800;
+  border: 0;
+  position: relative;
+  left: 12%;
+  padding: 20px;
+  border-radius: 0 20px 20px 0;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #e28800;
+  transition: 0.3s ease-out;
+}
+
+.weather-container {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  transition: all 0.5s ease;
+}
+
+.container.show .weather-container {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Delay pros cards dos 5 dias */
+.weather-item {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.container.show .weather-item {
+  animation: fadeUp 0.5s ease forwards;
+}
+
+.weather-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.weather-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.weather-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.weather-item:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.weather-item:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
